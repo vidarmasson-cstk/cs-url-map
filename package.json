@@ -1,0 +1,10 @@
+{
+  "name": "contentstack-url-map",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node build-url-map.mjs",
+    "test": "node --test"
+  }
+}
