@@ -1,0 +1,31 @@
+# Secrets: keys for customer stacks stay on this Mac
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dependencies and builds (recreated by npm install / build)
+node_modules/
+.next/
+.nuxt/
+.output/
+dist/
+build/
+out/
+.vercel/
+.turbo/
+.cache/
+__pycache__/
+.venv/
+venv/
+
+# Logs and OS noise
+logs/
+*.log
+.DS_Store
+
+# Large exports and recordings: keep them out of git
+*.zip
+*.mp4
+*.mov
